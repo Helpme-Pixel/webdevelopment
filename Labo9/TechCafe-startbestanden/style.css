@@ -1,0 +1,45 @@
+/* Schrijf hier je CSS. */
+Body {
+    background-color: #f0f4f8;
+    color: #334155;
+    margin: 0px;
+    font-family: Arial, sans-serif;
+}
+Header {
+    background-color: #17324d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+nav {
+    background-color: #244b6b;
+}
+nav ul {
+    text-align: center;
+    margin: unset;
+    :hover {
+        background-color: #387c83;
+    }
+    padding-block: 10px;
+    color: white;
+    text-decoration: none;
+    list-style: none;
+
+}
+main {
+    width: 500px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    border: 1px solid #cbd5e1;
+    margin: 20px;
+}
+main p {
+    font-style: italic;
+}
+.status {
+    color: green;
+}
+.status, .full {
+    color: red;
+}

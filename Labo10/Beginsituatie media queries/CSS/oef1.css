@@ -1,0 +1,64 @@
+body {
+	font: 1.2em/1.2 Helvetica, arial, sans-serif;
+	margin: 0 3%;
+	background: #f4f4f4; /* smartphone background */
+}
+
+h1 {
+	font-size: 1.8em;
+	margin: .9em 0 0 0;
+}
+h2 {
+	font-size: 1.5em;
+	margin: 1.5em 0 0 0;
+}
+
+img {
+	max-width: 100%;
+}
+
+figure {
+	background: black;
+	border-radius: 5px;
+	color: red;
+	margin: 0;
+	padding: 10px;
+	text-align: center;
+	box-sizing: border-box;
+}
+
+figcaption {
+	font-size: .8em;
+}
+
+/* Gallery layout */
+.gallery {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 20px;
+}
+
+/* Smartphones: all photos stacked, one per row */
+.gallery figure {
+	flex: 0 0 100%;
+}
+
+/* Tablets (>= 768px): two photos side by side, new background */
+@media (min-width: 768px) {
+	body {
+		background: #dfe9f5;
+	}
+	.gallery figure {
+		flex: 0 0 calc(50% - 10px);
+	}
+}
+
+/* Desktops (>= 992px): three photos side by side, new background */
+@media (min-width: 992px) {
+	body {
+		background: #cfe0d0;
+	}
+	.gallery figure {
+		flex: 0 0 calc(33.333% - 14px);
+	}
+}

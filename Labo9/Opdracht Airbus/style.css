@@ -1,0 +1,139 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.page {
+    width: 95%;
+    margin: 0 auto;
+}
+.top-header {
+    position: relative;
+    height: 200px;
+    background: url("images/bgsky3.jpg") center / cover no-repeat;
+    color: darkblue;
+    text-align: center;
+}
+.top-title {
+    position: relative;
+    z-index: 1;
+    margin: 0;
+    padding-top: 10px;
+    font-size: 300%;
+    font-weight: bold;
+    font-style: italic;
+}
+.top-subtitle {
+    position: relative;
+    z-index: 1;
+    margin: 0;
+    font-size: 240%;
+    font-weight: bold;
+}
+.top-plane {
+    position: absolute;
+    right: 250px;
+    bottom: 60px;
+    width: 300px;
+    z-index: 2;
+}
+.content {
+    display: flex;
+}
+.news {
+    order: 2;
+    flex: 0 0 25%;
+    box-sizing: border-box;
+    background-color: #dddddd;
+    border: 1px solid #999999;
+}
+.news p {
+    margin: 0;
+    padding: 0 10px 10px;
+    color: #666666;
+    font-size: 90%;
+}
+.news h3 {
+    margin: 0;
+    padding: 2px 0;
+    background-color: blue;
+    color: white;
+    text-align: center;
+    font-size: 120%;
+}
+.main {
+    order: 1;
+    flex: 0 0 calc(75% - 10px);
+    margin-right: 10px;
+}
+.introduction {
+    display: flex;
+    align-items: center;
+    background-color: #ffffff;
+    color: #000000;
+    text-align: justify;
+}
+.logo {
+    flex: 0 0 auto;
+    margin: 20px;
+}
+.logo img {
+    display: block;
+}
+.introduction p {
+    flex: 1;
+    margin: 20px 30px 20px 0;
+}
+.highlight {
+    color: blue;
+    font-weight: bold;
+    font-style: italic;
+}
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+    background-color: #999999;
+}
+.photo-frame {
+    padding: 10px;
+    background-color: #ffffff;
+    border: 1px dotted #999999;
+}
+.photo-frame img {
+    display: block;
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+}
+.bottom {
+    display: flex;
+    background-color: #666666;
+    color: #ffffff;
+    line-height: 2em;
+    padding: 10px 0;
+}
+.link-block {
+    flex: 1;
+    padding-left: 120px;
+}
+.bottom ul {
+    margin: 0;
+    padding-left: 1.2em;
+}
+.bottom a {
+    color: #ffffff;
+}
+
+.bottom a:hover {
+    color: red;
+}
+.copyright {
+    background-color: #ffffff;
+    color: #000000;
+    text-align: center;
+    padding: 5px 0;
+}
+.copyright p {
+    margin: 0;
+}

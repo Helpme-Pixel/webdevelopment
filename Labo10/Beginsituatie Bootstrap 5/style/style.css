@@ -1,0 +1,12 @@
+.box {
+    min-height: 100px;
+    margin-bottom: 1rem;
+}
+
+.light {
+    background: #dadde6;
+}
+
+.dark {
+    background: #a9b0b8;
+}
